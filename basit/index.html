@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <body>
+
+
+  <!-- Header -->
+  <header>
+    <h2 class="logo">MyPortfolio</h2>
+    <nav>
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="section">
+    <img src="image.png" alt="James Michael Ricaforte" class="profile-pic">
+    <h1>Hello, I'm <span>James Michael Ricaforte</span></h1>
+    <p>A Web Developer & Designer</p>
+    <button onclick="scrollToSection('projects')">View My Work</button>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>My Activities</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>Laboratory 1</h3>
+        <p>Activity 1</p>
+        <a href="Lab1.html">Click here to View</a>
+        <span class="like-btn" onclick="toggleLike(this)">&#10084;</span>
+      </div>
+      <div class="project-card">
+        <h3>Laboratory 2</h3>
+        <p>Activity 2</p>
+        <a href="Lab2.html">Click here to View</a>
+        <span class="like-btn" onclick="toggleLike(this)">&#10084;</span>
+      </div>
+      <div class="project-card">
+        <h3>Laboratory 3</h3>
+        <p>Activity 3</p>
+        <a href="Lab3.html">Click here to View</a>
+        <span class="like-btn" onclick="toggleLike(this)">&#10084;</span>
+      </div>
+      <div class="project-card">
+        <h3>Laboratory 4</h3>
+        <p>Activity 4</p>
+        <a href="Lab4.html">Click here to View</a>
+        <span class="like-btn" onclick="toggleLike(this)">&#10084;</span>
+      </div>
+    </div>
+  </section>
+ 
+ 
+  <footer>
+    <p>© 2026 My Portfolio | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

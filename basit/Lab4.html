@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Basit Page</title>
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #f1f1f1;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .container {
+      max-width: 1100px;
+      width: 100%;
+      position: relative; /* for floating back button */
+    }
+
+    /* BACK BUTTON */
+    .back-btn {
+      position: absolute;
+      top: -50px;
+      left: 0;
+      background: #00bcd4;
+      color: #111;
+      padding: 10px 25px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,188,212,0.4);
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #00acc1;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(0,188,212,0.7);
+    }
+
+    /* PROFILE CARD */
+    .profile-card {
+      background: rgba(28,31,38,0.95);
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: floatCard 4s ease-in-out infinite;
+    }
+
+    .profile-header {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      transition: all 0.3s ease;
+    }
+
+    .profile-header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      margin-bottom: 15px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .profile-header img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px #00bcd4;
+    }
+
+    .profile-header h1 {
+      font-size: 2rem;
+      color: #e0e7ff;
+    }
+
+    .profile-header p {
+      opacity: 0.9;
+    }
+
+    .profile-content {
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      animation: fadeInSection 1.5s ease forwards;
+    }
+
+    .section h2 {
+      margin-bottom: 12px;
+      color: #00bcd4;
+      font-size: 1.3rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: #00bcd4;
+      color: #111;
+      padding: 8px 14px;
+      border-radius: 25px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #00bcd4;
+    }
+
+    .profile-actions {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      background: #4f46e5;
+      color: #c7f0fe;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 500;
+      transition: all 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn.secondary {
+      background: #6b7280;
+    }
+
+    .btn:hover {
+      background: #4338ca;
+      box-shadow: 0 5px 20px rgba(67, 56, 202, 0.5);
+      transform: translateY(-2px);
+    }
+
+    @media (min-width: 768px) {
+      .profile-card {
+        flex-direction: row;
+      }
+
+      .profile-header {
+        width: 35%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .profile-content {
+        width: 65%;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes floatCard {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes fadeInSection {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- BACK BUTTON -->
+    <button class="back-btn" onclick="goBack()">← Back</button>
+
+    <div class="profile-card">
+      <div class="profile-header">
+        <img src="image.png" alt="Profile Picture">
+        <h1>JAMES BASIT RICAFORTE</h1>
+        <p>Frontend Developer</p>
+      </div>
+
+      <div class="profile-content">
+        <div class="section">
+          <h2>About Me</h2>
+          <p>
+            I’m a passionate web developer who loves building responsive,
+            user-friendly interfaces and clean designs.
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Responsive Design</span>
+            <span class="skill">React</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>Contact</h2>
+          <div class="profile-actions">
+            <a href="mailto:jamesbasitricaforte@gmail.com" class="btn">Email</a>
+            <a href="#" class="btn secondary">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function goBack() {
+      window.history.back(); // Navigate to previous page
+    }
+  </script>
+
+</body>
+</html>
